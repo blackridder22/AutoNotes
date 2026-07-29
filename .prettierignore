@@ -1,0 +1,9 @@
+.wxt
+.output
+.codebase-memory
+chrome-mv3
+.agents
+node_modules
+coverage
+pnpm-lock.yaml
+skills-lock.json

@@ -1,0 +1,12 @@
+node_modules
+.agents
+skills-lock.json
+.pnpm-store
+.wxt
+.output
+.codebase-memory
+chrome-mv3
+artifacts
+coverage
+*.log
+.DS_Store
